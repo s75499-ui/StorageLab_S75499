@@ -1,0 +1,3 @@
+First line from res/raw sample
+Second line for Scanner test
+Third line of sample text

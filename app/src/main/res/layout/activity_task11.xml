@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/etDisplayName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Display name (DataStore)" />
+    <Switch android:id="@+id/swDarkMode" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dark mode (DataStore)" />
+
+    <EditText android:id="@+id/etTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Note title" />
+    <EditText android:id="@+id/etBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Note body" />
+    <EditText android:id="@+id/etSearchTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Search title" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnPickPhoto" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Attach Photo" />
+        <Button android:id="@+id/btnSaveNote" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Save Note" />
+        <Button android:id="@+id/btnExportNote" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Export SAF" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvNotesList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:textIsSelectable="true" />
+
+    <TextView
+        android:id="@+id/tvOutput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textIsSelectable="true" />
+</LinearLayout>
